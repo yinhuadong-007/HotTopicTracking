@@ -1,0 +1,29 @@
+{
+  "name": "google-hot-words-tracker",
+  "version": "1.0.0",
+  "description": "A Node.js application that tracks Google search suggestions for hot keywords",
+  "main": "dist/src/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/src/index.js",
+    "dev": "ts-node src/index.ts",
+    "watch": "tsc --watch"
+  },
+  "keywords": [
+    "google",
+    "search",
+    "suggestions",
+    "hot-words",
+    "tracking"
+  ],
+  "author": "HotTopicTracker",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.9",
+    "typescript": "^5.2.2",
+    "ts-node": "^10.9.1"
+  }
+}
